@@ -1,0 +1,26 @@
+{
+	"info": {
+		"_postman_id": "694c3e9a-0683-4f19-9102-05fda1a506a1",
+		"name": "BootcampRedis",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "38698567"
+	},
+	"item": [
+		{
+			"name": "consultaClienteRedis",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "EliminaClienteRedis",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		}
+	]
+}

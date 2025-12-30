@@ -1,0 +1,18 @@
+[{
+  "_id": {
+    "$oid": "68fa5ac03d2c1fb7c42efdc0"
+  },
+  "nombre": "Juan",
+  "apellido": "Lopez",
+  "correo": "jlopez@gmail.com",
+  "dni": "456789632"
+},
+{
+  "_id": {
+    "$oid": "68fa5af93d2c1fb7c42efdc4"
+  },
+  "nombre": "Jose",
+  "apellido": "Diaz",
+  "correo": "jdiaz@gmail.com",
+  "dni": "456789633"
+}]
